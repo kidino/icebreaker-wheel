@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Icebreaker - Wheel of Fortune</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Icebreaker Session</h1>
+        
+        <div class="content-wrapper">
+            <!-- Instructions Box on the Left -->
+            <div class="instructions-box">
+                <h2>Welcome! 👋</h2>
+                <p>Let's get to know each other better!</p>
+                
+                <div class="instruction-content">
+                    <h3>Please introduce yourself by sharing:</h3>
+                    <ul>
+                        <li>📛 <strong>Your Name</strong></li>
+                        <li>🏢 <strong>Your Organization</strong></li>
+                        <li>💼 <strong>Your Professional Background</strong></li>
+                        <li>🎯 <strong>One topic from the wheel</strong></li>
+                    </ul>
+                    
+                    <div class="instruction-note">
+                        <p><strong>How to play:</strong></p>
+                        <p>Click the "SPIN THE WHEEL" button and share something interesting about the topic you land on!</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Wheel Section on the Right -->
+            <div class="wheel-section">
+                <div class="wheel-container">
+                    <div class="wheel" id="wheel">
+                        <div class="segment segment1">Hobby</div>
+                        <div class="segment segment2">Travel</div>
+                        <div class="segment segment3">Childhood</div>
+                        <div class="segment segment4">Food</div>
+                    </div>
+                    <div class="pointer"></div>
+                </div>
+                
+                <button class="spin-button" id="spinButton">SPIN THE WHEEL!</button>
+                
+                <div class="result-box" id="resultBox">
+                    <h3>Your Topic:</h3>
+                    <div class="result-text" id="resultText">Click spin to start!</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
